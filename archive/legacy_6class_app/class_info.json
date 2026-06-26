@@ -1,0 +1,26 @@
+{
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "class_ru": {
+    "cardboard": "картон",
+    "glass": "стекло",
+    "metal": "металл",
+    "paper": "бумага",
+    "plastic": "пластик",
+    "trash": "прочие отходы"
+  },
+  "class_to_idx": {
+    "cardboard": 0,
+    "glass": 1,
+    "metal": 2,
+    "paper": 3,
+    "plastic": 4,
+    "trash": 5
+  }
+}
